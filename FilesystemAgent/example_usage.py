@@ -3,7 +3,7 @@ import os
 
 def main():
     # 從環境變數讀取 OpenAI API 金鑰
-    api_key = os.environ.get("api_key")
+    api_key = os.environ.get("api_key_0927")
     if not api_key:
         print("錯誤: 請在 .env 檔案中設定 api_key")
         return

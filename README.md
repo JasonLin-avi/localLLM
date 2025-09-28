@@ -45,6 +45,15 @@ python langchainChatOpenAI.py  # LangChain + OpenAI 整合
 
 ## 依賴管理
 
+### 設置 API 金鑰
+
+在 `.env` 檔中設置 API 金鑰，例如：
+
+```plaintext
+api_key=your_api_key_here
+```
+
+確保 `.env` 檔存在項目根目錄中，並包含上述內容。
 ### 更新依賴清單
 ```bash
 pip freeze > requirement.txt
